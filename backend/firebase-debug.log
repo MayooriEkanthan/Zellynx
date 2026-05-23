@@ -1,0 +1,34 @@
+[debug] [2026-05-23T17:32:53.861Z] ----------------------------------------------------------------------
+[debug] [2026-05-23T17:32:53.863Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2026-05-23T17:32:53.863Z] CLI Version:   15.18.0
+[debug] [2026-05-23T17:32:53.863Z] Platform:      win32
+[debug] [2026-05-23T17:32:53.863Z] Node Version:  v22.17.0
+[debug] [2026-05-23T17:32:53.864Z] Time:          Sat May 23 2026 23:02:53 GMT+0530 (India Standard Time)
+[debug] [2026-05-23T17:32:53.864Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-05-23T17:32:54.975Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-23T17:32:54.975Z] > authorizing via signed-in user (sliitcompetition74@gmail.com)
+[debug] [2026-05-23T17:32:55.248Z] openjdk version "22.0.1" 2024-04-16
+
+[debug] [2026-05-23T17:32:55.248Z] OpenJDK Runtime Environment (build 22.0.1+8-16)
+OpenJDK 64-Bit Server VM (build 22.0.1+8-16, mixed mode, sharing)
+
+[debug] [2026-05-23T17:32:55.298Z] Parsed Java major version: 22
+[info] i  emulators: Starting emulators: functions, firestore, extensions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions, firestore, extensions"}}
+[info] i  emulators: Detected demo project ID "demo-no-project", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail. {"metadata":{"emulator":{"name":"hub"},"message":"Detected demo project ID \"demo-no-project\", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail."}}
+[debug] [2026-05-23T17:32:55.314Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-05-23T17:32:55.314Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-05-23T17:32:55.314Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-05-23T17:32:55.314Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-05-23T17:32:55.319Z] Write emulator hub locator at C:\Users\HP\AppData\Local\Temp\hub-demo-no-project.json
+[debug] [2026-05-23T17:32:55.326Z] [Extensions] Started Extensions emulator, this is a noop.
+[debug] [2026-05-23T17:32:55.330Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-05-23T17:32:55.330Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-05-23T17:32:55.330Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-05-23T17:32:55.330Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[debug] [2026-05-23T17:32:55.344Z] defaultcredentials: writing to file C:\Users\HP\AppData\Roaming\firebase\sliitcompetition74_gmail_com_application_default_credentials.json
+[debug] [2026-05-23T17:32:55.345Z] Setting GAC to C:\Users\HP\AppData\Roaming\firebase\sliitcompetition74_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\HP\\AppData\\Roaming\\firebase\\sliitcompetition74_gmail_com_application_default_credentials.json"}}
+[info] i  firestore: downloading cloud-firestore-emulator-v1.21.0.jar... {"metadata":{"emulator":{"name":"firestore"},"message":"downloading cloud-firestore-emulator-v1.21.0.jar..."}}
+[debug] [2026-05-23T17:32:55.365Z] >>> [apiv2][query] GET https://storage.googleapis.com/firebase-preview-drop/emulator/cloud-firestore-emulator-v1.21.0.jar 
+[debug] [2026-05-23T17:32:56.128Z] <<< [apiv2][status] GET https://storage.googleapis.com/firebase-preview-drop/emulator/cloud-firestore-emulator-v1.21.0.jar 200
+[debug] [2026-05-23T17:32:56.128Z] <<< [apiv2][body] GET https://storage.googleapis.com/firebase-preview-drop/emulator/cloud-firestore-emulator-v1.21.0.jar [stream]

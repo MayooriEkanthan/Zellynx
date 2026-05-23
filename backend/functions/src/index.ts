@@ -71,6 +71,11 @@ export const onProductWrite = onDocumentWritten("users/{uid}/inventory/{productI
   const targetId = event.params.productId;
   const vendorUid = event.params.uid;
 
+  if (!currentProductState) {
+    logger.info(`[ZELLYNX ENGINE] Document data is undefined. Skipping processing.`);
+    return;
+  }
+
   // Modern Marketing Guardrail: If visibility setting is disabled, completely eject item from search visibility
   if (!currentProductState.isPublic) {
     logger.info(`[ZELLYNX ENGINE] Private isolation toggle active for SKU: ${targetId}. Drops out from marketplace query arrays.`);
